@@ -1,0 +1,6 @@
+! Title: Fluff Filter
+! Description: A filter as lightweight as fluff.
+
+! ---------- Ads ----------
+matomeantena.com##div:has(> a[href*="/012063a4c7/"])
+nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
