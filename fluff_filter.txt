@@ -3,7 +3,7 @@
 
 ! ---------- Ads ----------
 ||img.bbchat.tv/images/bannar/7575.gif$image,domain=bbspink.com
-5chan.jp##[href="https://costype.net"]
+5chan.jp##a[href*="costype.net"]
 bbspink.com##a[href*="bb-chat.tv/?2ch_m"]
 matomeantena.com##div:has(> a[href*="/012063a4c7/"])
 nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
