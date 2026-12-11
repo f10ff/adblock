@@ -4,7 +4,11 @@
 ! ---------- Ads ----------
 ||img.bbchat.tv/images/bannar/7575.gif$image,domain=bbspink.com
 ||tw-av.com/re-sc/landing/$all,domain=ansuko.net
+5ch.io##section#tadaima-widget
 5chan.jp##a[href*="costype.net"]
 ansuko.net##section#custom_html-4
 bbspink.com##a[href*="bb-chat.tv/?2ch_m"]
 nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
+
+! ---------- Annoyances ----------
+5chan.jp##div#matomedane_pagelist
