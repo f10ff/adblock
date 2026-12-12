@@ -3,12 +3,17 @@
 
 ! ---------- Ads ----------
 ||img.bbchat.tv/images/bannar/7575.gif$image,domain=bbspink.com
-||tw-av.com/re-sc/landing/$all,domain=ansuko.net
-5ch.io##section#tadaima-widget
+||matomeantena.com/*.json|$xhr
+||nullpoantenna.com/*.json|$xhr
+5ch.io###tadaima-widget
+5ch.io##.reader-leaderboard
 5chan.jp##a[href*="costype.net"]
-ansuko.net##section#custom_html-4
-bbspink.com##a[href*="bb-chat.tv/?2ch_m"]
+ansuko.net##.widget_custom_html:has(#happy-place)
+bbspink.com##a[href*="bb-chat.tv"]
+matomeantena.com,nullpoantenna.com##div:has(> a[class*="-c"] span[class$="-pr"])
+matomeantena.com,nullpoantenna.com##div:has(> a[rel~="nofollow"] > span[class$="-pr"])
+matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > div > span[id$="-pr"])
 nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 
 ! ---------- Annoyances ----------
-5chan.jp##div#matomedane_pagelist
+5chan.jp###matomedane_pagelist
