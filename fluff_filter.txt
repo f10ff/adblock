@@ -3,8 +3,6 @@
 
 ! ---------- Ads ----------
 ||img.bbchat.tv/images/bannar/7575.gif$image,domain=bbspink.com
-||matomeantena.com/*.json|$xhr
-||nullpoantenna.com/*.json|$xhr
 5ch.io###tadaima-widget
 5ch.io##.reader-leaderboard
 5chan.jp##a[href*="costype.net"]
