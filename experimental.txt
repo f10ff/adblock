@@ -1,0 +1,100 @@
+! Title: Experimental
+! Version: 1.3.5
+! ---------- Ads ----------
+||cc3001.dmm.co.jp^$domain=matomeantena.com|nullpoantenna.com
+||img.bbchat.tv/images/bannar/7575.gif$image,domain=bbspink.com
+!||matomeantena.com/*.json|$xhr
+!||nullpoantenna.com/*.json|$xhr
+5ch.io###tadaima-widget
+5ch.io##.reader-leaderboard
+5chan.jp##a[href*="costype.net"]
+ansuko.net##.widget_custom_html:has(#happy-place)
+bbspink.com##a[href*="bb-chat.tv"]
+matomeantena.com,nullpoantenna.com##a[rel~="sponsored"]
+matomeantena.com,nullpoantenna.com##div:has(> a[class*="-c"] span[class$="-pr"])
+matomeantena.com,nullpoantenna.com##div:has(> a[rel~="nofollow"] > span[class$="-pr"])
+matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > div > span[id$="-pr"])
+matomeantena.com,nullpoantenna.com##script[src*="ad-stir.com"]
+nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
+! Click-triggered ads
+||leavycranes.com^
+||nextzonepagebestz.monster^
+||pieshopweedish.shop^
+||realkeynextpage.monster^
+
+! ---------- Suspicious ----------
+/:\/\/(media|o|s)\.8ch\.net\//
+/img[0-9]+\.imgspice\.com/
+|https://*.momi3.net/*$domain=momi3.net
+|https://aramame.net/*$domain=aramame.net
+|https://bipblog.com/*$domain=bipblog.com
+|https://football-2ch.com/*$domain=football-2ch.com
+|https://ime2.jp/*$domain=ime2.jp
+!|https://ivworld.net/*$domain=ivworld.net
+!|https://ivworld.xyz/*$domain=ivworld.xyz
+|https://jukman.com/*$domain=jukman.com
+|https://momi3.net/*$domain=momi3.net
+|https://www.adultblogranking.com/*$domain=adultblogranking.com
+|https://www.hidekixxxrock.com/*$domain=hidekixxxrock.com
+!|https://www.ivworld.net/*$domain=ivworld.net
+|https://www.jukman.com/*$domain=jukman.com
+|https://www.massigra.net/*$domain=massigra.net
+||4xxxx.org^$third-party
+||aramame.net^$third-party
+||bianco.newapexdrive.com^$third-party
+||bigwarp.art^$third-party
+||bigwarp.io^$third-party
+||ime2.jp^$third-party
+||img.bbchat.tv^$third-party
+||ivworld.xyz^$third-party
+||jukman.com^$third-party
+||www.adultblogranking.com^$third-party
+! Cloudflare
+||ca1.cloudflarecaptcha.com^
+||ca2.cloudflarecaptcha.com^
+! FC2
+||error.fc2id.com^
+||tls.fc2.com^
+! img*
+||it1.imgtown.net^
+||iv1.imgview.net^
+||r01.imgrock.net^
+
+! ---------- Annoyances ----------
+5chan.jp###matomedane_pagelist
+! login popup on Google search
+!google.co.jp,google.com##.XPuBac
+!google.co.jp,google.com##.Y5Ip8c
+!google.co.jp,google.com##iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]
+!google.co.jp,google.com#?#iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]:upward(div[style^="overflow: hidden; position: absolute; top: 0px; width: 370px;"])
+! Disable Google Lens
+!google.co.jp,google.com##.M8H8pb
+!google.co.jp,google.com##+js(aeld, dragenter)
+! Floating Element
+!lenso.ai##.extension-redirect
+!news.yahoo.co.jp##a[data-cl-params*="cmtfloat"][href$="/comments"]
+
+! ---------- Shorteners / File Hosting ----------
+! SHORTXLINKS (Last updated: 09/25/2026)
+!/^mtc\d+.*/##+js(trusted-create-html, body, <img src='' onerror='(()=>{const X=()=>{try{const i=document.querySelector("input[name=newwpsafelink]");if(!i)return null;const j=JSON.parse(atob(i.value));const q=j.linkr.indexOf("safelink_redirect=")+18;return JSON.parse(atob(j.linkr.slice(q))).safelink}catch(e){return null}};const W=()=>new Promise(r=>{let n=0;const c=()=>{const i=document.querySelector("input[name=newwpsafelink]");if(i)return r(i);if(++n>300)return r(null);setTimeout(c\,100)};c()});const R=async()=>{const i=await W();if(!i)return;const u=X();if(!u)return;const c=document.createElement("div");Object.assign(c.style\,{position:"fixed"\,top:"50%"\,left:"50%"\,transform:"translate(-50%\,-50%)"\,zIndex:"2147483647"\,background:"linear-gradient(135deg\,#fbbf24\,#e8942a)"\,color:"#1a1206"\,padding:"24px 40px"\,fontSize:"32px"\,fontFamily:"system-ui\,sans-serif"\,textAlign:"center"\,fontWeight:"bold"\,borderRadius:"16px"\,boxShadow:"0 20px 60px rgba(0\,0\,0\,.5)"});document.body.appendChild(c);let t=30;c.innerText="WAIT "+t+"s";const iv=setInterval(()=>{t--;if(t>0){c.innerText="WAIT "+t+"s"}else{clearInterval(iv);c.remove();location.assign(u)}}\,1000)};R()})();'>)
+
+!shortxlinks.com##.sponsors-section, .bg_cover.footer-area, .navbar-toggler
+!softurl.in##.sponsors-section
+!softurl.in##footer > .container > .row
+
+! MANUAL METHOD: SHARECUT - PAYCUT (v2.61.105) Modified [MANUAL / FAST — CHOOSE ONE]
+!atalayhocapdr.com,fakta-tts.com,fridfullresa.org,lalaloot.com,mondolegge.it,randevuayir.com,ravellawfirm.com,sosyallekazan.com###verify-button-container, [id^="timer-pos"]:others()
+!atalayhocapdr.com,fakta-tts.com,fridfullresa.org,lalaloot.com,mondolegge.it,randevuayir.com,ravellawfirm.com,sosyallekazan.com##+js(aeld, /focus|blur|mouseenter|mouseleave/)
+!atalayhocapdr.com,fakta-tts.com,fridfullresa.org,lalaloot.com,mondolegge.it,randevuayir.com,ravellawfirm.com,sosyallekazan.com##+js(trusted-create-html, body, <img src='/n5dev.png' onerror='const check = () => { const el = document.querySelector("#coffer-image-container\, .verify-image"); if (el && (el.offsetWidth > 0 || el.offsetHeight > 0 || el.getClientRects().length > 0)) { window.appStores.startCofferTimer(); return true; } return false; }; const obs = new MutationObserver(() => { if (check()) obs.disconnect(); }); obs.observe(document.body\, { childList: true\, subtree: true\, attributes: true\, attributeFilter: ["style"\, "class"] }); if (check()) obs.disconnect();'></img>)
+!atalayhocapdr.com,fakta-tts.com,fridfullresa.org,lalaloot.com,mondolegge.it,randevuayir.com,ravellawfirm.com,sosyallekazan.com##+js(nano-sib, , /1000|1e3|100/gm, 0.02)
+!atalayhocapdr.com,fakta-tts.com,fridfullresa.org,lalaloot.com,mondolegge.it,randevuayir.com,ravellawfirm.com,sosyallekazan.com##+js(no-fetch-if, /test-ipv6.com|ipify.org/)
+!atalayhocapdr.com,fakta-tts.com,fridfullresa.org,lalaloot.com,mondolegge.it,randevuayir.com,ravellawfirm.com,sosyallekazan.com##+js(rpnt, script, /const\s+currentIp\s*=\s*["']([0-9a-fA-F.:]+)["'];?/gm)
+
+! FAST METHOD: (Last updated: 06/07/2026) Modified [MANUAL / FAST — CHOOSE ONE]
+!atalayhocapdr.com,fridfullresa.org,mondolegge.it,randevuayir.com##+js(trusted-create-html, body, <img src='/n5dev.png' onerror='const ck = () => { const b = document.querySelector("#delete-session-btn"); if (b?.offsetParent) { b.click(); return true; } }; if (!ck()) new MutationObserver(ck).observe(document.body\, { childList: true\, subtree: true\, attributes: true }); const p = JSON.parse(document.querySelector("astro-island").getAttribute("props")); const d = p.session[1].finalDestination[1]; if (d) location.href = d;'></img>)
+
+! SHRTSLUG - STFLY (Last updated: 04/13/2026) Modified
+!biovetro.net,dailyjobposting.xyz,digiztechno.com,financefernly.com,napmap.net,shrtslug.biz,stfly.me,technons.com,tournguide.com,yrtourguide.com##+js(trusted-create-html, div, <img src="x" onerror='(function(){"use strict";const firstStepKeywords=["start"\, "begin"\, "open"\, "click here to proceed"];const followUpKeywords=["click here"\, "get to next step"\, "scroll to continue"\, "continue"];function getElementByXpath(path){return document.evaluate(path\, document\, null\, XPathResult.FIRST_ORDERED_NODE_TYPE\, null).singleNodeValue;}function isVisible(el){if(!el)return false;const style=window.getComputedStyle(el);return!!(el.offsetWidth||el.offsetHeight||el.getClientRects().length)&&style.display!=="none"&&style.visibility!=="hidden"&&style.opacity!=="0";}function isVerified(){const verifiedUI=getElementByXpath("//div[contains(@class\, \"iconcaptcha-modal__body-title\") and normalize-space(text())=\"Verification complete.\"] | //*[@id=\"captcha-result\" and normalize-space()=\"Verified!\"]");if(verifiedUI)return true;try{const captcha=window.turnstile||window.hcaptcha||window.grecaptcha;if(captcha&&typeof captcha.getResponse==="function"&&captcha.getResponse())return true;}catch(e){}const captchaBox=document.querySelector(".cf-turnstile\, #captcha\, .h-captcha\, .g-recaptcha\, iframe[src*=\"cloudflare\"]");return!captchaBox;}const processPage=()=>{const buttons=document.querySelectorAll("button\, a.btn\, input[type=\"submit\"]");buttons.forEach(btn=>{const text=(btn.innerText||btn.value||"").toLowerCase().trim();const id=(btn.id||"").toLowerCase();if(!isVisible(btn)||btn.disabled)return;if(firstStepKeywords.some(k=>text===k)||id.endsWith("_start")){if(btn.dataset.clicked!=="true"){btn.click();btn.dataset.clicked="true";}return;}const isFollowUp=followUpKeywords.some(k=>text.includes(k))||/^[a-f0-9]{32}/.test(id);if(isFollowUp&&isVerified()){if(btn.dataset.clicked==="true")return;btn.dataset.clicked="true";const randomDelay=Math.floor(Math.random()*1000)+1200;setTimeout(()=>{if(!btn.disabled&&isVisible(btn)){btn.click();}else{btn.dataset.clicked="false";}}\, randomDelay);}});};setInterval(processPage\, 800);processPage();})();'>)
+
+! Juba News (Last updated: 09/14/2026)
+!jubaget.com##+js(trusted-create-html, body, <img style="display:none" src="/n5dev.png" onerror='(()=>{const A=window.addEventListener;window.addEventListener=function(t\,l\,o){if(t!="beforeunload")return A.call(this\,t\,l\,o)};const S=m=>new Promise(r=>setTimeout(r\,m))\,B=document.createElement("div");Object.assign(B.style\,{position:"fixed"\,top:"300px"\,left:"50%"\,transform:"translateX(-50%)"\,zIndex:"2147483647"\,background:"linear-gradient(135deg\,var(--amber\,#f5b942)\,#e8942a)"\,color:"#1a1206"\,padding:"14px 22px"\,fontSize:"20px"\,textAlign:"center"\,fontWeight:"bold"\,borderRadius:"6px"\,boxShadow:"0 4px 20px rgba(0\,0\,0\,.4)"\,fontFamily:"system-ui\,sans-serif"\,minWidth:"240px"\,lineHeight:"1.4"})\,P=(m\,s)=>{B.isConnected||document.body.appendChild(B);B.innerHTML=m+(s?"<div style=\"font-size:13px;font-weight:normal;opacity:.85;margin-top:4px\">"+s+"</div>":"")}\,F=(c\,u\,b)=>fetch(u\,{method:"POST"\,headers:{"Content-Type":"application/json"\,"X-CSRF-TOKEN":c.csrf\,"X-Requested-With":"XMLHttpRequest"\,Accept:"application/json"}\,credentials:"same-origin"\,body:JSON.stringify(b)}).then(r=>r.json().catch(()=>({ok:0})))\,G=(s\,p)=>s?.steps?.find(x=>x.placement_id==p)\,W=()=>new Promise(r=>{const c=()=>{const e=document.querySelector(".ads-captcha\,[data-role=\"captcha\"]");return e&&(e.hidden||e.style.display=="none"||getComputedStyle(e).display=="none")};if(c())return r();const e=document.querySelector(".ads-captcha\,[data-role=\"captcha\"]");e&&new MutationObserver((_\,o)=>{c()&&(o.disconnect()\,r())}).observe(e\,{attributes:1});const i=setInterval(()=>{c()&&(clearInterval(i)\,r())}\,200)}); async function step(c\,t\,s\,n){const p=s.placement_id\,d=(s.dwell_seconds||15)*1e3;P("Watching ad "+n\,"Preparing…");s.interacted||await F(c\,c.endpoints.interaction\,{session:t\,placement_id:p\,ad_placement_id:p\,context:"main"});const k=await F(c\,c.endpoints.click\,{session:t\,placement_id:p});if(!k.ok||!k.url)throw Error("click:"+(k.message||"no url"));const m=k.url.match(/\/gate\/visit\/([^\/?]+)\/(\d+)/);if(!m)throw Error("URL:"+k.url);const v=m[1]\,q=+m[2]\,I=await F(c\,c.endpoints.interaction\,{session:v\,placement_id:q\,ad_placement_id:q\,context:"visit"});if(!I.ok)throw Error("visit:"+(I.message||"?"));let D=Math.round(d/1e3)\,L=Date.now()\,V=D;const R=()=>P("Watching ad "+n\,D+"s remaining");R();const T=setInterval(()=>{D=Math.max(0\,Math.ceil(V-(Date.now()-L)/1e3));R()}\,250)\,t0=Date.now();while(Date.now()-t0<d+2e3){await S(1800+Math.random()*1200);const h=await F(c\,c.endpoints.heartbeat\,{session:v\,placement_id:q\,visible_ms:0\,away_ms:Date.now()-t0});typeof h.remaining_ms=="number"&&(D=V=Math.max(0\,Math.ceil(h.remaining_ms/1e3))\,L=Date.now()\,R());if(h.remaining_ms===0)break}clearInterval(T);P("Watching ad "+n\,"Finishing…");await F(c\,c.endpoints.return\,{session:v\,placement_id:q});await S(800);const st=await F(c\,c.endpoints.state\,{session:t});return!!G(st.session\,p)?.completed} async function done(c\,t){P("All ads watched"\,"Finishing…");for(let i=1;i<=10;i++){const r=await F(c\,c.endpoints.complete\,{session:t});if(r.ok&&r.redirect)return P("Done!"\,"Opening link…")\,await S(600)\,window.onbeforeunload=null\,void(location.href=r.redirect);if(r.ok&&r.round_completed)return P("Round complete"\,"Reloading…")\,await S(600)\,window.onbeforeunload=null\,void location.reload();if(r.code=="too_fast"&&r.wait){const w=r.wait*Math.pow(1.4\,i-1);P("Wait required"\,"Retrying in "+Math.round(w)+"s…");await S((w+1)*1e3);continue}break}P("Error"\,"Could not complete")} async function main(){const c=window.AdsGateConfig;if(!c)return;await W();await S(500);const t=localStorage.getItem("ads_session_"+c.code);if(!t)return P("Error"\,"No token");const st=await F(c\,c.endpoints.state\,{session:t});if(!st.ok)return P("Error"\,st.message||"Invalid session");if(st.session.unlocked)return void done(c\,t);const p=st.session.steps.filter(s=>!s.completed);if(!p.length)return void done(c\,t);const g=p[0]\,n=st.session.steps.findIndex(s=>s.placement_id==g.placement_id)+1;let o=0;for(let i=1;i<=3&&!o;i++)try{o=await step(c\,t\,g\,n)}catch{P("Watching ad "+n\,"Retry "+i+"…");await S(2e3)}if(!o)return P("Watching ad "+n\,"Failed");window.postMessage({type:"ads-click-completed"\,placementId:g.placement_id}\,window.location.origin);await S(1200);const s2=await F(c\,c.endpoints.state\,{session:t});if(s2.session.unlocked){P("Done!"\,"Opening link…");await S(600);window.onbeforeunload=null;const r=await F(c\,c.endpoints.complete\,{session:t});if(r.ok&&r.redirect)location.href=r.redirect;return}if(s2.session.steps.some(s=>!s.completed))return P("Ad "+n+" done"\,"Next: ad "+(n+1))\,await S(800)\,main();await done(c\,t)} main().catch(e=>P("Error"\,String(e.message||e)))})();'>)
