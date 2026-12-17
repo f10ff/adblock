@@ -4,6 +4,8 @@
 ! ---------- Ads ----------
 ||cc3001.dmm.co.jp^$domain=matomeantena.com|nullpoantenna.com
 ||img.bbchat.tv/images/bannar/7575.gif$image,domain=bbspink.com
+!||matomeantena.com/*.json|$xhr
+!||nullpoantenna.com/*.json|$xhr
 5ch.io###tadaima-widget
 5ch.io##.reader-leaderboard
 5chan.jp##a[href*="costype.net"]
@@ -61,7 +63,11 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 
 ! ---------- Annoyances ----------
 5chan.jp###matomedane_pagelist
+! login popup on Google search
+!google.co.jp,google.com##iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]
+!google.co.jp,google.com#?#iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]:upward(div[style^="overflow: hidden; position: absolute; top: 0px; width: 370px;"])
 ! Disable Google Lens
+!google.co.jp,google.com##.M8H8pb
 !google.co.jp,google.com##+js(aeld, dragenter)
 ! Floating Element
 !lenso.ai##.extension-redirect
