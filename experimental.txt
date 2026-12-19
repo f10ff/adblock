@@ -1,5 +1,5 @@
 ! Title: Experimental
-! Version: 1.3.6
+! Version: 1.3.7
 
 ! ---------- Ads ----------
 ||cc3001.dmm.co.jp^$domain=matomeantena.com|nullpoantenna.com
@@ -69,6 +69,10 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 ! login popup on Google search
 !google.co.jp,google.com##iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]
 !google.co.jp,google.com#?#iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]:upward(div[style^="overflow: hidden; position: absolute; top: 0px; width: 370px;"])
+! Chrome prompt on Google search
+!google.com##div[data-hveid="CAIQAQ"]:has(#promo_label_id)
+!google.com##basic-promo-image
+!google.com##span#promo_label_id
 ! Disable Google Lens
 !google.co.jp,google.com##.M8H8pb
 !google.co.jp,google.com##+js(aeld, dragenter)
