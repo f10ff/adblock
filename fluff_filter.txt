@@ -17,6 +17,7 @@ matomeantena.com,nullpoantenna.com##div:has(> a[rel~="nofollow"] > span[class$="
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > div > span[id$="-pr"])
 matomeantena.com,nullpoantenna.com##li:has(> a[rel~="sponsored"])
 matomeantena.com,nullpoantenna.com##li:has(> div > a[rel~="sponsored"])
+matomeantena.com,nullpoantenna.com##li[data-exposure]
 matomeantena.com,nullpoantenna.com##script[src*="ad-stir.com"]
 nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 
