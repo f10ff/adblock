@@ -39,6 +39,7 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 |https://bipblog.com/*$domain=bipblog.com
 |https://brow2ing.com/*$domain=brow2ing.com
 |https://football-2ch.com/*$domain=football-2ch.com
+|https://gabiyori.com/*$domain=gabiyori.com
 |https://ime2.jp/*$domain=ime2.jp
 !|https://ivworld.net/*$domain=ivworld.net
 !|https://ivworld.xyz/*$domain=ivworld.xyz
