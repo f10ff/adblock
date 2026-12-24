@@ -1,5 +1,5 @@
 ! Title: Experimental
-! Version: 1.3.8
+! Version: 1.3.9
 
 ! ---------- Ads ----------
 ||cc3001.dmm.co.jp^$domain=matomeantena.com|nullpoantenna.com
@@ -10,12 +10,16 @@
 5chan.jp##a[href*="costype.net"]
 ansuko.net##.widget_custom_html:has(#happy-place)
 bbspink.com##a[href*="bb-chat.tv"]
+bipblog.com,vippers.jp##div.pair.blue
+bipblog.com,vippers.jp##div.pair.mint
+bipblog.com,vippers.jp##div[data-ld-strip="mid-pc"]
 gofilelab.com##.bance-ssp-desktop-inline-ad
 gofilelab.com##.bance-ssp-wipe-ad-error
 matomeantena.com,nullpoantenna.com##a[rel~="sponsored"]
 matomeantena.com,nullpoantenna.com##div:has(> a[class*="-c"] span[class$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="nofollow"] > span[class$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > div > span[id$="-pr"])
+matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > video[autoplay][loop])
 matomeantena.com,nullpoantenna.com##li:has(> a[rel~="sponsored"])
 matomeantena.com,nullpoantenna.com##li:has(> div > a[rel~="sponsored"])
 matomeantena.com,nullpoantenna.com##li[data-exposure]
@@ -33,17 +37,23 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 |https://*.momi3.net/*$domain=momi3.net
 |https://aramame.net/*$domain=aramame.net
 |https://bipblog.com/*$domain=bipblog.com
+|https://brow2ing.com/*$domain=brow2ing.com
 |https://football-2ch.com/*$domain=football-2ch.com
 |https://ime2.jp/*$domain=ime2.jp
 !|https://ivworld.net/*$domain=ivworld.net
 !|https://ivworld.xyz/*$domain=ivworld.xyz
 |https://jukman.com/*$domain=jukman.com
+|https://mindhack2ch.com/*$domain=mindhack2ch.com
 |https://momi3.net/*$domain=momi3.net
+|https://shitsumon-aru.net/*$domain=shitsumon-aru.net
+|https://vipsister23.com/*$domain=vipsister23.com
+|https://www.2monkeys.jp/*$domain=2monkeys.jp
 |https://www.adultblogranking.com/*$domain=adultblogranking.com
 |https://www.hidekixxxrock.com/*$domain=hidekixxxrock.com
 !|https://www.ivworld.net/*$domain=ivworld.net
 |https://www.jukman.com/*$domain=jukman.com
 |https://www.massigra.net/*$domain=massigra.net
+|https://www.matacoco.com/*$domain=matacoco.com
 ||4xxxx.org^$third-party
 ||aramame.net^$third-party
 ||bianco.newapexdrive.com^$third-party
