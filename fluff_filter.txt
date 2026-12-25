@@ -11,7 +11,7 @@ ansuko.net##.widget_custom_html:has(#happy-place)
 bbspink.com##a[href*="bb-chat.tv"]
 bipblog.com,vippers.jp##.pair.blue
 bipblog.com,vippers.jp##.pair.mint
-bipblog.com,vippers.jp##[data-ld-strip="mid-pc"]
+bipblog.com,vippers.jp##div[data-ld-strip="mid-pc"]
 gofilelab.com##.bance-ssp-desktop-inline-ad
 gofilelab.com##.bance-ssp-wipe-ad-error
 matomeantena.com,nullpoantenna.com##a[rel~="sponsored"]
