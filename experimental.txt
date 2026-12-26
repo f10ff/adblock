@@ -7,6 +7,8 @@
 !||nullpoantenna.com/*.json|$xhr
 5ch.io###tadaima-widget
 5ch.io##.reader-leaderboard
+5chan.jp###advertise_main_header
+5chan.jp###advertise_main_middle
 5chan.jp##a[href*="costype.net"]
 ansuko.net##.widget_custom_html:has(#happy-place)
 bbspink.com##a[href*="bb-chat.tv"]
@@ -84,6 +86,7 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 
 ! ---------- Annoyances ----------
 5chan.jp###matomedane_pagelist
+!5chan.jp##.gayaba_pref_link
 ! login popup on Google search
 !google.co.jp,google.com##iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]
 !google.co.jp,google.com#?#iframe[role="presentation"][src*="ogs.google."][src*="widget/callout"]:upward(div[style^="overflow: hidden; position: absolute; top: 0px; width: 370px;"])
