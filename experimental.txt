@@ -1,5 +1,5 @@
 ! Title: Experimental
-! Version: 1.3.9
+! Version: 1.4.0
 
 ! ---------- Ads ----------
 ||cc3001.dmm.co.jp^$domain=matomeantena.com|nullpoantenna.com
@@ -10,9 +10,9 @@
 5chan.jp##a[href*="costype.net"]
 ansuko.net##.widget_custom_html:has(#happy-place)
 bbspink.com##a[href*="bb-chat.tv"]
-bipblog.com,vippers.jp##.pair.blue
-bipblog.com,vippers.jp##.pair.mint
-bipblog.com,vippers.jp##div[data-ld-strip="mid-pc"]
+bipblog.com,uwakich.com,vippers.jp##.pair.blue
+bipblog.com,uwakich.com,vippers.jp##.pair.mint
+bipblog.com,uwakich.com,vippers.jp##div[data-ld-strip="mid-pc"]
 gofilelab.com##.bance-ssp-desktop-inline-ad
 gofilelab.com##.bance-ssp-wipe-ad-error
 matomeantena.com,nullpoantenna.com##a[rel~="sponsored"]
@@ -44,9 +44,12 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 !|https://ivworld.net/*$domain=ivworld.net
 !|https://ivworld.xyz/*$domain=ivworld.xyz
 |https://jukman.com/*$domain=jukman.com
+|https://kisslog2.com/*$domain=kisslog2.com
 |https://mindhack2ch.com/*$domain=mindhack2ch.com
 |https://momi3.net/*$domain=momi3.net
+|https://overjoyed.info/*$domain=overjoyed.info
 |https://shitsumon-aru.net/*$domain=shitsumon-aru.net
+|https://uwakich.com/*$domain=uwakich.com
 |https://vipsister23.com/*$domain=vipsister23.com
 |https://www.2monkeys.jp/*$domain=2monkeys.jp
 |https://www.adultblogranking.com/*$domain=adultblogranking.com
@@ -55,6 +58,7 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 |https://www.jukman.com/*$domain=jukman.com
 |https://www.massigra.net/*$domain=massigra.net
 |https://www.matacoco.com/*$domain=matacoco.com
+|https://www.netamesi.com/*$domain=netamesi.com
 ||4xxxx.org^$third-party
 ||aramame.net^$third-party
 ||bianco.newapexdrive.com^$third-party
@@ -64,6 +68,8 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 ||img.bbchat.tv^$third-party
 ||ivworld.xyz^$third-party
 ||jukman.com^$third-party
+||kisslog2.com^$third-party
+||overjoyed.info^$third-party
 ||www.adultblogranking.com^$third-party
 ! Cloudflare
 ||ca1.cloudflarecaptcha.com^
