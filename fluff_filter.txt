@@ -6,6 +6,8 @@
 ||img.bbchat.tv/images/bannar/7575.gif$image,domain=bbspink.com
 5ch.io###tadaima-widget
 5ch.io##.reader-leaderboard
+5chan.jp###advertise_main_header
+5chan.jp###advertise_main_middle
 5chan.jp##a[href*="costype.net"]
 ansuko.net##.widget_custom_html:has(#happy-place)
 bbspink.com##a[href*="bb-chat.tv"]
