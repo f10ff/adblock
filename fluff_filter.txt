@@ -21,10 +21,13 @@ matomeantena.com,nullpoantenna.com##div:has(> a[class*="-c"] span[class$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="nofollow"] > span[class$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > div > span[id$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > video[autoplay][loop])
+matomeantena.com,nullpoantenna.com##div[data-view-url][style*="position: fixed"][style*="width: 320px"][style*="height: 180px"]
 matomeantena.com,nullpoantenna.com##li:has(> a[rel~="sponsored"])
 matomeantena.com,nullpoantenna.com##li:has(> div > a[rel~="sponsored"])
+matomeantena.com,nullpoantenna.com##li:has(> span.text > a[rel~="sponsored"])
 matomeantena.com,nullpoantenna.com##li[data-exposure]
 matomeantena.com,nullpoantenna.com##script[src*="ad-stir.com"]
+nanjmuseum.com##.double-ad-container
 nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 
 ! ---------- Annoyances ----------
