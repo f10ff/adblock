@@ -1,5 +1,5 @@
 ! Title: Experimental
-! Version: 1.4.0
+! Version: 1.4.1
 
 ! ---------- Ads ----------
 ||cc3001.dmm.co.jp^$domain=matomeantena.com|nullpoantenna.com
@@ -22,10 +22,13 @@ matomeantena.com,nullpoantenna.com##div:has(> a[class*="-c"] span[class$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="nofollow"] > span[class$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > div > span[id$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="sponsored"] > video[autoplay][loop])
+matomeantena.com,nullpoantenna.com##div[data-view-url][style*="position: fixed"][style*="width: 320px"][style*="height: 180px"]
 matomeantena.com,nullpoantenna.com##li:has(> a[rel~="sponsored"])
 matomeantena.com,nullpoantenna.com##li:has(> div > a[rel~="sponsored"])
+matomeantena.com,nullpoantenna.com##li:has(> span.text > a[rel~="sponsored"])
 matomeantena.com,nullpoantenna.com##li[data-exposure]
 matomeantena.com,nullpoantenna.com##script[src*="ad-stir.com"]
+nanjmuseum.com##.double-ad-container
 nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 ! Click-triggered ads
 ||leavycranes.com^
@@ -40,6 +43,7 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 |https://aramame.net/*$domain=aramame.net
 |https://bipblog.com/*$domain=bipblog.com
 |https://brow2ing.com/*$domain=brow2ing.com
+|https://feedmeter.net/*$domain=feedmeter.net
 |https://football-2ch.com/*$domain=football-2ch.com
 |https://gabiyori.com/*$domain=gabiyori.com
 |https://ime2.jp/*$domain=ime2.jp
@@ -58,6 +62,7 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 |https://www.hidekixxxrock.com/*$domain=hidekixxxrock.com
 !|https://www.ivworld.net/*$domain=ivworld.net
 |https://www.jukman.com/*$domain=jukman.com
+|https://www.maruhorror.com/*$domain=maruhorror.com
 |https://www.massigra.net/*$domain=massigra.net
 |https://www.matacoco.com/*$domain=matacoco.com
 |https://www.netamesi.com/*$domain=netamesi.com
@@ -66,6 +71,7 @@ nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 ||bianco.newapexdrive.com^$third-party
 ||bigwarp.art^$third-party
 ||bigwarp.io^$third-party
+||feedmeter.net^$third-party
 ||ime2.jp^$third-party
 ||img.bbchat.tv^$third-party
 ||ivworld.xyz^$third-party
