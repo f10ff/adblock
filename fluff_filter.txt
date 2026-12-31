@@ -16,6 +16,9 @@ bipblog.com,uwakich.com,vippers.jp##.pair.mint
 bipblog.com,uwakich.com,vippers.jp##div[data-ld-strip="mid-pc"]
 gofilelab.com##.bance-ssp-desktop-inline-ad
 gofilelab.com##.bance-ssp-wipe-ad-error
+imagetwist.com###it-ms-bottom-strip
+imagetwist.com##.it-download-banner-area.text-center
+imagetwist.com##.it-viewer-promo
 matomeantena.com,nullpoantenna.com##a[rel~="sponsored"]
 matomeantena.com,nullpoantenna.com##div:has(> a[class*="-c"] span[class$="-pr"])
 matomeantena.com,nullpoantenna.com##div:has(> a[rel~="nofollow"] > span[class$="-pr"])
