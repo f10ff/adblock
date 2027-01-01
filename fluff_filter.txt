@@ -35,4 +35,5 @@ nanjmuseum.com##.double-ad-container
 nanjmuseum.com##.textwidget.custom-html-widget:has(a[href*="al.fanza.co.jp"])
 
 ! ---------- Annoyances ----------
+||matomedane.jp/page/image/thumb/$image,domain=5chan.jp
 5chan.jp###matomedane_pagelist
